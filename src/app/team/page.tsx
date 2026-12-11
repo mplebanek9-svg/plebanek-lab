@@ -61,7 +61,7 @@ export default function TeamPage() {
               Michigan State University
             </p>
             <p className="text-sm text-gray-600 mb-1">
-              Postdoc: Duke University / University of North Carolina
+              Postdoctoral Training: Duke University / University of North Carolina
             </p>
             <p className="text-sm text-gray-600 mb-5">
               Grad School: Northwestern University
@@ -73,6 +73,42 @@ export default function TeamPage() {
               </h4>
               <p className="text-sm text-gray-600 leading-relaxed">
                 Michael loves cooking (especially pasta), playing instruments, and reading science fiction novels.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="flex flex-col md:flex-row items-start gap-8 mb-16 md:mb-20">
+          {/* Lab Member Photo */}
+          <div className="w-full md:w-[260px] shrink-0 flex justify-center md:justify-start">
+            <img
+              src="/images/Brooke_photo.jpeg"
+              alt="Brooke Allen, Ph.D."
+              className="w-full max-w-[260px] h-auto rounded object-cover"
+            />
+          </div>
+
+          {/* Lab Member Info */}
+          <div className="flex-1 flex flex-col">
+            <h3 className="text-2xl font-semibold text-gray-900 mb-2">
+              Brooke Allen, Ph.D.
+            </h3>
+            <p className="text-base font-medium text-gray-700 mb-1">
+              Research Assistant
+            </p>
+            <p className="text-sm text-gray-600 mb-1">
+              Graduate Education: Illinois State University
+            </p>
+           <p className="text-sm text-gray-600 mb-5">
+              Undergraduate: University of Detroit Mercy
+            </p>
+
+            <div className="border-t border-gray-100 pt-3 mt-1">
+              <h4 className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">
+                Outside the Lab
+              </h4>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Brooke enjoys crocheting, rockhounding, and doing puzzles.
               </p>
             </div>
           </div>
